@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 
-const ROLES = ['Full Stack Developer', 'React.js Specialist', 'Next.js Engineer', 'Node.js Developer', 'GraphQL Architect'];
+const ROLES = ['Full Stack Developer', 'MERN Stack Developer', 'React.js Developer', 'Next.js Developer', 'Node.js Developer'];
 
 export default function HeroRole() {
   const [displayText, setDisplayText] = useState(ROLES[0]);
